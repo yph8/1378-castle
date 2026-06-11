@@ -1,0 +1,43 @@
+/**
+ * @name 1378 castle
+ * @version 9.0
+ * @description A dark castle by 1378
+ * @author 1378
+ * @invite fGhNz25ZwF
+ * @website https://guns.lol/7sw./
+ */
+@import url("https://xcruxiex.github.io/themes/themes-cores/neutron.css");
+@import url("https://xcruxiex.github.io/themes/core/badges.css");
+@import url("https://xcruxiex.github.io/themes/core/custom-font.css");
+@import url("https://xcruxiex.github.io/themes/core/hljs.css"); /* Code Block Styles */
+@import url("https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap"); /* Custom font import link (see fonts.google.com) */
+/*##########################################################################
+
+                 CHANGE VALUES BELOW TO CUSTOMIZE YOU THEME
+
+##########################################################################*/
+:root {
+  /* COLORS */
+  --themeColor1: rgba(255, 255, 255, 0.185); /* Theme's color 1 */
+  --themeColor2: rgb(255, 255, 255); /* Theme's color 2 */
+
+  /* CUSTOM FONT */
+  --customFont: 'Quicksand', monospace; /* Custom font, change the name in 'font name here', you must import the font first */
+
+  /* HOME BUTTON */
+  --homeImage: url('https://i.pinimg.com/736x/41/db/69/41db69c849a3d3de04e9573b2874140d.jpg');/* Home button image, must be a direct link | You can also set it to a gradient, google "css gradient"*/
+  --homeImageSize: cover;/* To cover the button, set to "cover". You can also set it to "100% 100%" but the image will be stretched. Set to "contain" to see the entire image */
+
+  /* BACKGROUND */
+  --backgroundImage: url('https://i.pinimg.com/736x/66/4f/d1/664fd147441d44d76205b97084b6909f.jpg');/* Backround image, must be a direct link | You can also set it to a gradient, google "css gradient"*/
+  --backgroundColor: rgba(0, 0, 0, 0.6); /* Background color */
+  --backgroundPosition: center; /* Image position | center, left, right, bottom, top */
+  --backgroundSize: Cover; /* To cover the entire app, set to "cover". You can also set it to "100% 100%" but the image will be stretched. Set to "contain" to see the entire image */
+  --backgroundRepeat: no-repeat; /* if you want the image to repeat | Google "css background repeat" */
+  --backgroundBlur: 0px; /* Set to 0 to remove blur | Set to 10px for average blur */
+  --backgroundOpacity: .5; /* 0 is transparent */
+
+  /* CODE BLOCKS */
+  --backgroundCode: rgba(255, 255, 255, 0.5);
+  --backgroundName: rgba(255, 255, 255, 0.5);
+}
